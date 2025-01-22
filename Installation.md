@@ -1,3 +1,5 @@
+## get the repo
+
 To install this project, you first need to download the github repo
 
 this can be done by running 
