@@ -18,6 +18,10 @@ to figure out which you are on, run
 ```
 echo $XDG_SESSION_TYPE
 ```
+## Running
+```
+python3 symmetric/encrypt.py
+```
 When run, the script checks what is on your clipboard. 
 
 If it is unencrypted text, it prompts the user to type something to encrypt. 
