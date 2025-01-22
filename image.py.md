@@ -2,7 +2,7 @@ image.py is located at [symmetric/image.py](https://github.com/tillay8/encryptio
 
 It only works on linux with a desktop environment installed.
 
-Dependencies
+## Dependencies
 
 This requires the python library [pycryptodome](https://pypi.org/project/pycryptodome/) and also [pillow](https://pypi.org/project/pillow/)
 
