@@ -4,11 +4,11 @@ It only works on linux with a desktop environment installed.
 
 ## Dependencies
 
-This requires the python library [pycryptodome](https://pypi.org/project/pycryptodome/)
+This requires the python libraries [pycryptodome](https://pypi.org/project/pycryptodome/) and [cryptography](https://pypi.org/project/cryptography/) 
 
-pycryptodome can be installed with pip (`pip install pycryptodome`)
+these can be installed with pip (`pip install pycryptodome cryptography`)
 
-it can also be installed with some package managers (`sudo pacman -S python-pycryptodome`)
+it can also be installed with some package managers (`sudo pacman -S python-pycryptodome python-cryptography`)
 
 If you are on X11, install the clipboard tool `xclip` with your package manager
 
