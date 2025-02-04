@@ -8,7 +8,7 @@ This requires the python libraries [pycryptodome](https://pypi.org/project/pycry
 
 these can be installed with pip (`pip install pycryptodome cryptography`)
 
-it can also be installed with some package managers (`sudo pacman -S python-pycryptodome python-cryptography`)
+it can also be installed with some package managers (`sudo pacman -S python-pycryptodome python-cryptography`) (`sudo apt install python3-pycryptodome`)
 
 If you are on X11, install the clipboard tool `xclip` with your package manager
 
